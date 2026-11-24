@@ -20,7 +20,7 @@ const projects = [
 
 const experience = [
   { role: 'Sales & Website Developer', company: 'Emu Technologies ZM', duration: 'Apr 2026 – Present', description: 'Building and maintaining client websites while supporting sales and business development at the company.' },
-  { role: 'Back-end Developer Intern', company: 'Emu Technologies ZM', duration: '1 Month', description: 'Assisted in the development of server-side logic and database management, gaining practical experience in back-end architecture within a fast-paced environment.' },
+  { role: 'Back-end Developer Intern', company: 'Emu Technologies ZM', duration: '3 Months', description: 'Assisted in the development of server-side logic and database management, gaining practical experience in back-end architecture within a fast-paced environment.' },
   { role: 'Website Developer', company: 'Chroma Pixel Games', duration: '1 Year, 4 Months', description: 'Designed and developed responsive web interfaces using HTML, CSS, and JavaScript to improve user engagement and user experience.' },
 ];
 
